@@ -1,0 +1,89 @@
+{
+ "drawing": "Consoles/1970-1979/78035 - 04-002 L3242A layout iss 1/1978 - 78035 - 78035-04-001 - CONSOLE AMDIO CONSOLE OUTLINE.jpg",
+ "version": 1,
+ "trace": "_traces/aa165f3f2749bcf8.svg",
+ "sheet": {
+  "number": "78035-04-001",
+  "title": "Console Audio Console Outline",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [2000, 1294],
+  "mm": [431.8, 279.4],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 431.9, 279.4],
+ "outlines": {
+  "line": {"rings": 583, "straight": {"n": 5620, "mm": 14738.4}, "curved": {"n": 492, "mm": 713.7}},
+  "text": {"rings": 69, "straight": {"n": 454, "mm": 438.1}, "curved": {"n": 134, "mm": 184.2}},
+  "tb": {"rings": 9, "straight": {"n": 98, "mm": 136.1}, "curved": {"n": 16, "mm": 17.1}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [66.9, 215.5, 91.1, 226.9], "w": 24.2, "h": 11.4, "from": "ring"},
+  {"mm": [91.5, 215.4, 144.4, 226.9], "w": 52.9, "h": 11.5, "from": "ring"},
+  {"mm": [91.8, 213.3, 144.4, 215.5], "w": 52.7, "h": 2.2, "from": "ring"},
+  {"mm": [145.3, 203.6, 169.3, 212.4], "w": 24.0, "h": 8.8, "from": "ring"},
+  {"mm": [75.8, 186.1, 85.7, 203.6], "w": 9.9, "h": 17.5, "from": "ring"},
+  {"mm": [87.9, 186.1, 91.5, 203.6], "w": 3.7, "h": 17.5, "from": "ring"},
+  {"mm": [145.3, 195.0, 149.0, 203.5], "w": 3.7, "h": 8.5, "from": "ring"},
+  {"mm": [163.7, 195.0, 169.3, 203.4], "w": 5.6, "h": 8.4, "from": "ring"},
+  {"mm": [151.1, 174.3, 155.0, 184.1], "w": 3.9, "h": 9.8, "from": "ring"},
+  {"mm": [157.0, 174.3, 169.3, 184.1], "w": 12.3, "h": 9.8, "from": "ring"},
+  {"mm": [87.9, 174.7, 91.5, 184.0], "w": 3.7, "h": 9.3, "from": "ring"},
+  {"mm": [92.0, 174.7, 94.1, 183.9], "w": 2.2, "h": 9.3, "from": "ring"},
+  {"mm": [112.5, 174.7, 116.4, 183.7], "w": 3.9, "h": 9.1, "from": "ring"},
+  {"mm": [132.8, 174.3, 138.6, 183.7], "w": 5.8, "h": 9.4, "from": "ring"},
+  {"mm": [147.0, 174.4, 150.7, 183.7], "w": 3.7, "h": 9.3, "from": "ring"},
+  {"mm": [159.7, 114.6, 164.7, 117.0], "w": 5.0, "h": 2.4, "from": "ring"},
+  {"mm": [103.4, 112.3, 108.6, 116.2], "w": 5.2, "h": 3.9, "from": "ring"},
+  {"mm": [67.4, 107.5, 83.3, 110.1], "w": 16.0, "h": 2.5, "from": "ring"},
+  {"mm": [85.7, 104.9, 98.0, 107.2], "w": 12.3, "h": 2.3, "from": "ring"},
+  {"mm": [66.9, 104.9, 79.5, 107.1], "w": 12.5, "h": 2.2, "from": "ring"},
+  {"mm": [100.2, 104.9, 104.1, 107.1], "w": 3.9, "h": 2.2, "from": "ring"},
+  {"mm": [66.9, 91.2, 91.5, 101.3], "w": 24.6, "h": 10.1, "from": "ring"},
+  {"mm": [92.0, 91.3, 144.4, 101.0], "w": 52.5, "h": 9.7, "from": "ring"},
+  {"mm": [144.9, 90.9, 150.7, 101.0], "w": 5.8, "h": 10.1, "from": "ring"},
+  {"mm": [293.6, 71.0, 306.1, 80.3], "w": 12.5, "h": 9.3, "from": "ring"},
+  {"mm": [141.4, 66.5, 144.9, 79.9], "w": 3.5, "h": 13.4, "from": "ring"},
+  {"mm": [380.6, 29.1, 386.9, 32.2], "w": 6.3, "h": 3.0, "from": "ring", "in_title_block": true},
+  {"mm": [387.1, 29.4, 393.4, 32.2], "w": 6.3, "h": 2.8, "from": "ring", "words": ["D4TL"], "in_title_block": true},
+  {"mm": [364.9, 20.1, 431.6, 29.4], "w": 66.7, "h": 9.3, "from": "ring", "words": ["WARD-BECk SYSTEMS", "WBS"], "in_title_block": true},
+  {"mm": [364.9, 16.8, 380.4, 19.9], "w": 15.5, "h": 3.0, "from": "ring", "in_title_block": true},
+  {"mm": [364.9, 10.4, 380.6, 13.4], "w": 15.8, "h": 3.1, "from": "ring"},
+  {"mm": [364.9, 7.1, 380.6, 10.1], "w": 15.8, "h": 3.0, "from": "ring"},
+  {"mm": [387.3, 1.1, 419.1, 7.3], "w": 31.7, "h": 6.3, "from": "ring", "words": ["78035-04-001"]},
+  {"mm": [380.8, 0.9, 387.1, 7.1], "w": 6.3, "h": 6.3, "from": "ring"},
+  {"mm": [364.9, 0.9, 380.6, 6.9], "w": 15.8, "h": 6.0, "from": "ring"}
+ ],
+ "text": {
+  "words": 9,
+  "lines": [
+   {"mm": [386.9, 29.4, 392.9, 31.5], "text": "D4TL"},
+   {"mm": [404.8, 30.0, 414.1, 32.2], "text": "Klvrion"},
+   {"mm": [369.0, 22.0, 384.5, 25.9], "text": "WBS"},
+   {"mm": [388.8, 22.7, 429.9, 26.5], "text": "WARD-BECk SYSTEMS"},
+   {"mm": [387.8, 14.7, 423.4, 19.5], "text": "L3242A CONSOLE"},
+   {"mm": [388.6, 9.7, 396.4, 13.1], "text": "ADO"},
+   {"mm": [397.5, 9.3, 407.8, 13.1], "text": "CONSOLE"},
+   {"mm": [389.1, 1.7, 415.6, 6.0], "text": "78035-04-001"}
+  ]
+ },
+ "title_block": {
+  "mm": [360.3, 16.5, 431.8, 32.0],
+  "from": "title-block words (training set)",
+  "text": ["D4TL", "Klvrion", "WBS", "WARD-BECk SYSTEMS", "L3242A CONSOLE"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 78035-04-001, size B (assumed) 432 × 279 mm, 2000 × 1294 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–432 mm across, 0–279 mm up",
+  "- **Outlines:** line 583 rings, 5,620 straight (14,738 mm) / 492 curved (714 mm); text 69 rings, 454 straight (438 mm) / 134 curved (184 mm); tb 9 rings, 98 straight (136 mm) / 16 curved (17.1 mm)",
+  "- **Closed boxes:** 35 (4 in the title block); named: 78035-04-001",
+  "- **Words (OCR):** 9 in 8 lines: D4TL · Klvrion · WBS · WARD-BECk SYSTEMS · L3242A CONSOLE · ADO · CONSOLE · 78035-04-001",
+  "- **Title block:** (360, 16)–(432, 32) mm: D4TL · Klvrion · WBS · WARD-BECk SYSTEMS · L3242A CONSOLE"
+ ]
+}
